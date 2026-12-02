@@ -13,5 +13,5 @@ permissions:
 jobs:
   Review:
     name: Review
-    uses: cybersec-oper-oss/.github/.github/workflows/reusable-review-dependencies.yml@v1.3.0
+    uses: ./.github/workflows/reusable-review-dependencies.yml@v1.3.0
     
