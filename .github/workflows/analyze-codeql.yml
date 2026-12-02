@@ -21,5 +21,5 @@ permissions:
 jobs:
   analyze:
     name: Analyze
-    uses: cybersec-oper-oss/.github/.github/workflows/reusable-analyze-codeql.yml@v1.3.0
+    uses: ./.github/workflows/reusable-analyze-codeql.yml
     
