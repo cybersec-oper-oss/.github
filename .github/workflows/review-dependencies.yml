@@ -1,10 +1,6 @@
 name: "Dependency review"
 
 on:
-  push:
-    branches:
-      - "main"
-      - "development"
   pull_request:
     branches:
       - "main"
