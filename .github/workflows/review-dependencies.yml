@@ -1,0 +1,17 @@
+name: "Dependency review"
+
+on:
+  pull_request:
+    branches:
+      - "main"
+      - "development"
+
+permissions:
+  contents: read
+  pull-requests: write
+
+jobs:
+  Review:
+    name: Review
+    uses: cybersec-oper-oss/.github/.github/workflows/reusable-review-dependencies.yml@v1.3.0
+    
