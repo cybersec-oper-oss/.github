@@ -82,9 +82,9 @@ To maintain a consistent and transparent
 approach, we provide organization-wide
 community guidelines.
 
-- [Contributing Guidelines](../CONTRIBUTING.md)
-- [Code of Conduct](../CODE_OF_CONDUCT.md)
-- [Security Policy](../../SECURITY.md)
+- [Contributing Guidelines](../.github/CONTRIBUTING.md)
+- [Code of Conduct](../.github/CODE_OF_CONDUCT.md)
+- [Security Policy](../SECURITY.md)
 
 Individual repositories may provide additional
 project-specific instructions and requirements.
