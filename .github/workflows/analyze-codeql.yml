@@ -1,0 +1,25 @@
+name: "CodeQL Advanced"
+
+on:
+  push:
+    branches:
+      - "main"
+      - "development"
+  pull_request:
+    branches:
+      - "main"
+      - "development"
+  schedule:
+    - cron: '28 1 * * 3'
+
+permissions:
+  contents: read
+  security-events: write
+  packages: read
+  actions: read
+
+jobs:
+  analyze:
+    name: Analyze
+    uses: cybersec-oper-oss/.github/.github/workflows/reusable-analyze-codeql.yml@v1.3.0
+    
